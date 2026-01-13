@@ -1,0 +1,8 @@
+{
+  "name": "LiteMeet",
+  "description": "A modern, minimal video meeting application enabling real-time video, audio, and chat communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
